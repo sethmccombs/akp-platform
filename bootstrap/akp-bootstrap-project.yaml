@@ -30,7 +30,7 @@ spec:
   destinations:
     - name: in-cluster
       namespace: argocd
-    - name: test-instance-onboarding
+    - name: kargo
       namespace: '*'
   clusterResourceWhitelist:
     - group: '*'

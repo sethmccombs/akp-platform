@@ -37,7 +37,7 @@ spec:
         directory:
           recurse: true
       destination:
-        name: test-instance-onboarding
+        name: kargo
       syncPolicy:
         automated:
           prune: true
